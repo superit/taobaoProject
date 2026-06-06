@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="5dp"
+    android:background="@color/white"
+    android:padding="10dp">
+
+    <!-- 商品图片 -->
+    <ImageView
+        android:id="@+id/iv_goods_image"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:scaleType="centerCrop"
+        android:src="@android:drawable/ic_menu_report_image"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:contentDescription="商品图片" />
+
+    <!-- 商品标题 -->
+    <TextView
+        android:id="@+id/tv_goods_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:text="商品标题"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_goods_image"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 销量/标签 -->
+    <TextView
+        android:id="@+id/tv_goods_sales"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="4dp"
+        android:background="#FFF0E6"
+        android:padding="2dp"
+        android:text="销量标签"
+        android:textColor="#FF5000"
+        android:textSize="11sp"
+        app:layout_constraintStart_toEndOf="@id/iv_goods_image"
+        app:layout_constraintTop_toBottomOf="@id/tv_goods_name" />
+
+    <!-- 店铺名称 -->
+    <TextView
+        android:id="@+id/tv_goods_shop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="4dp"
+        android:text="店铺名称"
+        android:textColor="@color/gray_text"
+        android:textSize="11sp"
+        app:layout_constraintStart_toEndOf="@id/iv_goods_image"
+        app:layout_constraintTop_toBottomOf="@id/tv_goods_sales" />
+
+    <!-- 商品价格 -->
+    <TextView
+        android:id="@+id/tv_goods_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="4dp"
+        android:text="￥0.00"
+        android:textColor="#FF5000"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_goods_image"
+        app:layout_constraintTop_toBottomOf="@id/tv_goods_shop" />
+
+    <!-- 购物车图标 -->
+    <ImageView
+        android:id="@+id/iv_add_to_cart"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@android:drawable/btn_default"
+        android:backgroundTint="#FFF0E6"
+        android:padding="6dp"
+        android:src="@android:drawable/ic_input_add"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:contentDescription="加购物车" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

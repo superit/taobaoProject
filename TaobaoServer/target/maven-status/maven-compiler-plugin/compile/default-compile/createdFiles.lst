@@ -1,0 +1,3 @@
+com\taobao\server\controller\GoodsController.class
+com\taobao\server\model\Goods.class
+com\taobao\server\TaobaoServerApplication.class

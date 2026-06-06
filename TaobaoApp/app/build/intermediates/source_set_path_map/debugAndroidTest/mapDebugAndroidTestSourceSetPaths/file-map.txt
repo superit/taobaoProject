@@ -1,0 +1,4 @@
+com.taobao.mockapp.test.app-androidTest-0 E:\CursorProjects\TaoBaoProject\TaobaoApp\app\build\generated\res\resValues\androidTest\debug
+com.taobao.mockapp.test.app-mergeDebugAndroidTestResources-1 E:\CursorProjects\TaoBaoProject\TaobaoApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.taobao.mockapp.test.app-mergeDebugAndroidTestResources-2 E:\CursorProjects\TaoBaoProject\TaobaoApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.taobao.mockapp.test.app-debugAndroidTest-3 E:\CursorProjects\TaoBaoProject\TaobaoApp\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

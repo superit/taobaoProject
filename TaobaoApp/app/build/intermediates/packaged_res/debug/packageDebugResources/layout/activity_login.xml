@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="24dp">
+
+    <!-- 顶部状态与标题栏 -->
+    <RelativeLayout
+        android:id="@+id/rl_login_header"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentTop="true">
+
+        <ImageButton
+            android:id="@+id/btn_login_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_centerVertical="true"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_revert"
+            android:contentDescription="返回" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:text="帮助"
+            android:textColor="#333333"
+            android:textSize="14sp" />
+    </RelativeLayout>
+
+    <!-- 中间登录输入卡片 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/rl_login_header"
+        android:layout_marginTop="20dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- 淘宝圆角 LOGO -->
+        <ImageView
+            android:id="@+id/iv_login_logo"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/ic_launcher_round"
+            android:scaleType="fitCenter"
+            android:contentDescription="淘宝Logo" />
+
+        <!-- 账户名输入栏 (带图标及下划线风格) -->
+        <EditText
+            android:id="@+id/et_username"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/bg_login_input"
+            android:hint="请输入账户名"
+            android:inputType="text"
+            android:drawableStart="@drawable/ic_login_user"
+            android:drawablePadding="10dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:textColor="#333333"
+            android:textColorHint="#CCCCCC"
+            android:textSize="14sp"
+            android:importantForAutofill="no" />
+
+        <!-- 密码输入栏 (带图标、眼睛切换和忘记密码的下划线风格) -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_login_input"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/iv_pwd_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="4dp"
+                android:src="@drawable/ic_login_pwd"
+                android:contentDescription="密码图标" />
+
+            <EditText
+                android:id="@+id/et_password"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_toEndOf="@id/iv_pwd_icon"
+                android:layout_toStartOf="@+id/tv_eye_toggle"
+                android:layout_marginStart="10dp"
+                android:background="@null"
+                android:hint="请输入密码"
+                android:inputType="textPassword"
+                android:textColor="#333333"
+                android:textColorHint="#CCCCCC"
+                android:textSize="14sp"
+                android:importantForAutofill="no" />
+
+            <TextView
+                android:id="@+id/tv_eye_toggle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toStartOf="@id/tv_forgot_password"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="12dp"
+                android:text="👁"
+                android:textColor="#888888"
+                android:textSize="16sp"
+                android:padding="4dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless" />
+
+            <TextView
+                android:id="@+id/tv_forgot_password"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="4dp"
+                android:text="忘记密码"
+                android:textColor="#666666"
+                android:textSize="12sp" />
+        </RelativeLayout>
+
+        <!-- 验证码输入栏 (带图标和获取验证码的下划线风格) -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_login_input"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/iv_sms_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="4dp"
+                android:src="@drawable/ic_login_sms"
+                android:contentDescription="验证码图标" />
+
+            <EditText
+                android:id="@+id/et_sms_code"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_toEndOf="@id/iv_sms_icon"
+                android:layout_toStartOf="@+id/btn_get_code"
+                android:layout_marginStart="10dp"
+                android:background="@null"
+                android:hint="请输入验证码"
+                android:inputType="number"
+                android:textColor="#333333"
+                android:textColorHint="#CCCCCC"
+                android:textSize="14sp"
+                android:importantForAutofill="no" />
+
+            <Button
+                android:id="@+id/btn_get_code"
+                style="?android:attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:text="获取验证码"
+                android:textColor="#FF5000"
+                android:textSize="13sp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp" />
+        </RelativeLayout>
+
+        <!-- 登录按钮 (橘色渐变胶囊) -->
+        <Button
+            android:id="@+id/btn_login"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/bg_login_button"
+            android:text="登录"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:elevation="2dp" />
+
+        <!-- 底部切换与注册链接 -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp">
+
+            <TextView
+                android:id="@+id/tv_sms_login_link"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="短信验证码登录"
+                android:textColor="#666666"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tv_register_link"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:text="注册"
+                android:textColor="#666666"
+                android:textSize="13sp" />
+        </RelativeLayout>
+    </LinearLayout>
+
+    <!-- 底部支付宝快捷登录按钮 -->
+    <Button
+        android:id="@+id/btn_alipay_login"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/bg_alipay_button"
+        android:drawableStart="@drawable/ic_alipay_logo"
+        android:drawablePadding="8dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:text="支付宝账户快速登录"
+        android:textColor="#666666"
+        android:textSize="13sp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:elevation="1dp" />
+
+</RelativeLayout>

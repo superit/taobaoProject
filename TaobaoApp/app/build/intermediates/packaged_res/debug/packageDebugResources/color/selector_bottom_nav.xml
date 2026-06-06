@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 选中状态为淘宝橙 -->
+    <item android:state_checked="true" android:color="#FF5000" />
+    <!-- 未选中状态为精致深灰 -->
+    <item android:color="#7A7E83" />
+</selector>

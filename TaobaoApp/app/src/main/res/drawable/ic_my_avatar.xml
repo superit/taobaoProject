@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="60"
+    android:viewportHeight="60">
+    <!-- Outer circle background -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M30,30m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    <!-- Cute character face/hat -->
+    <path
+        android:fillColor="#FF5000"
+        android:pathData="M30,12c-8,0 -15,4 -15,10c0,1 1,2 2,2h26c1,0 2,-1 2,-2c0,-6 -7,-10 -15,-10z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M22,30m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M38,30m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <!-- Blush -->
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M16,33m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M44,33m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <!-- Smile -->
+    <path
+        android:fillColor="#FF5000"
+        android:pathData="M30,42c-4,0 -6,-3 -6,-3c0,0 2,-1 6,-1s6,1 6,1c0,0 -2,3 -6,3z" />
+</vector>

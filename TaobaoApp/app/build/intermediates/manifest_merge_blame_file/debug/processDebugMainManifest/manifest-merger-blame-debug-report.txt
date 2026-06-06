@@ -1,0 +1,128 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.taobao.mockapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- 网络请求权限 -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:5:5-67
+12-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:5:22-64
+13    <!-- 通讯录权限 -->
+14    <uses-permission android:name="android.permission.READ_CONTACTS" />
+14-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:7:5-72
+14-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:7:22-69
+15
+16    <permission
+16-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\transforms-4\2f0b762fe58fd0b1ffb0c562d7ec27b7\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+17        android:name="com.taobao.mockapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\transforms-4\2f0b762fe58fd0b1ffb0c562d7ec27b7\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\transforms-4\2f0b762fe58fd0b1ffb0c562d7ec27b7\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.taobao.mockapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\transforms-4\2f0b762fe58fd0b1ffb0c562d7ec27b7\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\transforms-4\2f0b762fe58fd0b1ffb0c562d7ec27b7\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:9:5-49:19
+23        android:allowBackup="true"
+23-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:10:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.9.0] C:\Users\ASUS\.gradle\caches\transforms-4\2f0b762fe58fd0b1ffb0c562d7ec27b7\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:icon="@drawable/ic_launcher"
+27-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:11:9-45
+28        android:label="范志博"
+28-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:12:9-28
+29        android:networkSecurityConfig="@xml/network_security_config"
+29-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:16:9-69
+30        android:roundIcon="@drawable/ic_launcher_round"
+30-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:13:9-56
+31        android:supportsRtl="true"
+31-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:14:9-35
+32        android:theme="@style/Theme.TaobaoApp" >
+32-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:15:9-47
+33
+34        <!-- 欢迎界面 (设计1) -->
+35        <activity
+35-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:19:9-27:20
+36            android:name="com.taobao.mockapp.SplashActivity"
+36-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:20:13-61
+37            android:exported="true"
+37-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:21:13-36
+38            android:theme="@style/Theme.TaobaoApp.FullScreen" >
+38-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:22:13-62
+39            <intent-filter>
+39-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:23:13-26:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:24:17-69
+40-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:24:25-66
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:25:17-77
+42-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:25:27-74
+43            </intent-filter>
+44        </activity>
+45
+46        <!-- 主界面 (设计2) -->
+47        <activity
+47-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:30:9-32:40
+48            android:name="com.taobao.mockapp.MainActivity"
+48-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:31:13-59
+49            android:exported="false" />
+49-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:32:13-37
+50
+51        <!-- 注册登录界面 (设计3) -->
+52        <activity
+52-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:35:9-37:40
+53            android:name="com.taobao.mockapp.LoginActivity"
+53-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:36:13-60
+54            android:exported="false" />
+54-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:37:13-37
+55
+56        <!-- 商品详情界面 (设计5) -->
+57        <activity
+57-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:40:9-42:40
+58            android:name="com.taobao.mockapp.DetailActivity"
+58-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:41:13-61
+59            android:exported="false" />
+59-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:42:13-37
+60
+61        <!-- 查看系统通讯录界面 (设计9) -->
+62        <activity
+62-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:45:9-47:40
+63            android:name="com.taobao.mockapp.ContactActivity"
+63-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:46:13-62
+64            android:exported="false" />
+64-->E:\CursorProjects\TaoBaoProject\TaobaoApp\app\src\main\AndroidManifest.xml:47:13-37
+65
+66        <provider
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\transforms-4\aa8151602013719232593a1fa4a3c0a8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+67            android:name="androidx.startup.InitializationProvider"
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\transforms-4\aa8151602013719232593a1fa4a3c0a8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+68            android:authorities="com.taobao.mockapp.androidx-startup"
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\transforms-4\aa8151602013719232593a1fa4a3c0a8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+69            android:exported="false" >
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\transforms-4\aa8151602013719232593a1fa4a3c0a8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+70            <meta-data
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\transforms-4\aa8151602013719232593a1fa4a3c0a8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\transforms-4\aa8151602013719232593a1fa4a3c0a8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+72                android:value="androidx.startup" />
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ASUS\.gradle\caches\transforms-4\aa8151602013719232593a1fa4a3c0a8\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+73            <meta-data
+73-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\ASUS\.gradle\caches\transforms-4\e4c4a0c2fd957a6addbaa114cb5bb76c\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+74                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+74-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\ASUS\.gradle\caches\transforms-4\e4c4a0c2fd957a6addbaa114cb5bb76c\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+75                android:value="androidx.startup" />
+75-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\ASUS\.gradle\caches\transforms-4\e4c4a0c2fd957a6addbaa114cb5bb76c\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+76        </provider>
+77    </application>
+78
+79</manifest>

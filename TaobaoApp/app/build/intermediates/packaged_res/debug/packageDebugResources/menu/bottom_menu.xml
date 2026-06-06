@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_taobao"
+        android:icon="@drawable/ic_bottom_nav_home"
+        android:title="淘宝" />
+    <item
+        android:id="@+id/navigation_weitao"
+        android:icon="@drawable/ic_bottom_nav_discover"
+        android:title="微淘" />
+    <item
+        android:id="@+id/navigation_msg"
+        android:icon="@drawable/ic_bottom_nav_msg"
+        android:title="消息" />
+    <item
+        android:id="@+id/navigation_cart"
+        android:icon="@drawable/ic_bottom_nav_cart"
+        android:title="购物车" />
+    <item
+        android:id="@+id/navigation_my"
+        android:icon="@drawable/ic_bottom_nav_my"
+        android:title="我的淘宝" />
+</menu>
